@@ -1,0 +1,132 @@
+
+/* masonry gallery */
+
+.gallery{
+
+    max-width:1600px;
+    margin:60px auto;
+    padding:20px;
+
+    column-width:420px;
+    column-gap:60px;
+}
+
+figure{
+
+    margin:0 0 50px 0;
+    break-inside:avoid;
+    text-align:center;
+}
+
+img{
+
+    width:100%;
+    height:auto;
+    border:6px solid #E17000;
+    display:block;
+}
+
+.vlag{
+
+    width:50px;
+    height:auto;
+    border:none;
+    display:block;
+}
+
+/* Floaty thingies*/
+.rijtje{
+    display:flex;
+    align-items:center;
+    margin-right:20px;
+    gap: 20px;
+}
+
+/* Teksten */
+
+figcaption{
+
+    margin-top:12px;
+    font-size:14px;
+    color:antiquewhite
+}
+
+    .title {
+        font-size: 2em;
+        color: #d1deeb;
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    .subtitle {
+        font-size: 1.6em;
+        color: #d1deeb;
+        text-align: center;
+        margin-top: 10px;
+         font-family: 'Baserkville Italic', serif;
+        src: url('./fonts/Baskervville-Italic.woff') format('woff');
+        font-weight: 400;
+        font-style: italic;
+    } 
+    .uitroep {
+        font-size: 1.7em;
+        color: #d1deeb;
+        background-color: #E17000;
+        text-align: center;
+        margin-top: 10px;
+         font-family: 'Baserkville Italic', serif;
+        src: url('./fonts/Baskervville-Italic.woff') format('woff');
+        font-weight: 400;
+        font-style: italic;
+    } 
+
+
+    .nederlands {
+        font-size: 1.6em;
+        color: #E17000;
+        text-align: center;
+        margin-top: 10px;
+         font-family: 'Baserkville Italic', serif;
+        src: url('./fonts/Baskervville-Italic.woff') format('woff');
+        font-weight: 600;
+        font-style: normal;
+    } 
+
+    .engels {
+        font-size: 1.6em;
+        color: #d1deeb;
+        text-align: center;
+        margin-top: 10px;
+         font-family: 'Baserkville Italic', serif;
+        src: url('./fonts/Baskervville-Italic.woff') format('woff');
+        font-weight: 400;
+        font-style: italic;
+    } 
+    .h3 {
+        font-size: 1.2em;
+        color: #d1deeb;
+        text-align: center;
+        margin-top: 10px;
+    }
+    .bg {
+        background-color: #003380;
+        padding: 20px;
+    }
+    .body {
+        font-family: Arial, sans-serif;
+        color: #E17000;
+        text-align: center;
+    }
+
+    
+
+    .btn {
+        background-color: #E17000;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+        font-size: 1.2em;
+    }
